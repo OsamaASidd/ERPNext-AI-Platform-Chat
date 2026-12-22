@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "creation": "2026-12-17 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "roles",
+  "from_portal",
+  "platform_url",
+  "site_key",
+  "app",
+  "to_portal",
+  "issuer",
+  "public_key",
+  "private_key"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "description": "In the desk, for staff with the roles below.",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Show the chat"
+  },
+  {
+   "description": "Empty: everyone who works in the desk. Customer and supplier portal accounts never.",
+   "fieldname": "roles",
+   "fieldtype": "Table MultiSelect",
+   "label": "Only for these roles",
+   "options": "AI Platform Chat Role"
+  },
+  {
+   "description": "Portal: Apps, your app, Verified sign-in.",
+   "fieldname": "from_portal",
+   "fieldtype": "Section Break",
+   "label": "From the AI platform's portal"
+  },
+  {
+   "fieldname": "platform_url",
+   "fieldtype": "Data",
+   "label": "Platform address",
+   "placeholder": "https://ai.example.com"
+  },
+  {
+   "fieldname": "site_key",
+   "fieldtype": "Data",
+   "label": "Site key",
+   "placeholder": "pk_…"
+  },
+  {
+   "fieldname": "app",
+   "fieldtype": "Data",
+   "label": "App",
+   "placeholder": "customer/app"
+  },
+  {
+   "description": "Copy these two into the portal. The private key stays in this ERPNext and is never shown.",
+   "fieldname": "to_portal",
+   "fieldtype": "Section Break",
+   "label": "For the AI platform's portal"
+  },
+  {
+   "description": "The address people open ERPNext with.",
+   "fieldname": "issuer",
+   "fieldtype": "Data",
+   "label": "This site's address"
+  },
+  {
+   "fieldname": "public_key",
+   "fieldtype": "Data",
+   "label": "Public key",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "private_key",
+   "fieldtype": "Password",
+   "hidden": 1,
+   "label": "Private key",
+   "no_copy": 1,
+   "print_hide": 1
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-17 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "AI Platform Chat",
+ "name": "AI Platform Chat Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
